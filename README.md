@@ -70,21 +70,6 @@ Contract ID:ST2J86AAJFVRENZ73YTE78Q4B45WM9FX58EMRCRXZ.EVChargingProject
 
 ![alt text](image.png)
 
-### Mainnet Deployment
-- **Contract Address**: `[To be updated]`
-- **Transaction ID**: `[To be updated]`
-- **Block Height**: `[To be updated]`
-- **Deploy Date**: `[To be updated]`
 
-### Testnet Deployment
-- **Contract Address**: `[To be updated]`
-- **Transaction ID**: `[To be updated]`
-- **Explorer Link**: `[To be updated]`
-
-### Contract Verification
-- **Source Code**: Available in this repository
-- **Compiler Version**: Clarity 2.0
-- **Optimization**: Enabled
-- **Verification Status**: `[Pending]`
 
 ---
